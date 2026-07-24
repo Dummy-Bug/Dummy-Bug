@@ -1,6 +1,6 @@
 ### Hi, I'm Laxit Rana👋
 
-**Backend & Agentic-AI Engineer @ Repute** · Bangalore 🇮🇳
+**Agentic-AI & Backend Engineer @ Repute** · Bangalore 🇮🇳
 
 I build scalable backend systems and LLM-powered agents — currently backend +
 agentic workflows for fintech identity & employment verification.
