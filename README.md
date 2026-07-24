@@ -7,6 +7,6 @@ agentic workflows for fintech identity & employment verification.
 
 - 🔭 Backend in **Java / Spring Boot**, **Python** for ML & agents
 - 🌱 Going deep: applied ML → neural nets → LLM / agent systems
-- 💬 Reach me on [LinkedIn](https://linkedin.com/in/laxit)
+- 💬 Reach me on [LinkedIn](https://www.linkedin.com/in/laxitrana/)
 
 **Stack:** Python · Agentic AI · FastAPI · MCP LLM agents · Java · Spring Boot · REST · 
