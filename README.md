@@ -6,7 +6,7 @@ I build scalable backend systems and LLM-powered agents — currently backend +
 agentic workflows for fintech identity & employment verification.
 
 - 🔭 Backend in **Java / Spring Boot**, **Python** for ML & agents
-- 🌱 Going deep: applied ML → neural nets → LLM / agent systems
+- 🌱 Going deep: Agentic Engineering
 - 💬 Reach me on [LinkedIn](https://www.linkedin.com/in/laxitrana/)
 
 **Stack:** Python · Agentic AI · FastAPI · MCP LLM agents · Java · Spring Boot · REST · 
